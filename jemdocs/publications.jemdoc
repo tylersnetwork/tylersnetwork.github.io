@@ -1,45 +1,34 @@
-# jemdoc: menu{MENU}{publicAations.html}A
+# jemdoc: menu{MENU}{publicAations.html}
 = Tyler Derr - Publications
 
-== Preprints
-. [https://arxiv.org/abs/2610.00737 Personalized Image Generation with Reasoning and Reflection]. \n Bo Ni, Ngoc N Tran, Qinwen Ge, Franck Dernoncourt, Seunghyun Yoon, Samyadeep Basu, Sungchul Kim, Puneet Mathur, Nedim Lipka, Tong Yu, Yu Wang, Ryan A Rossi, Tyler Derr. \n
-. [https://arxiv.org/abs/2609.38593 Prompt2Skill: Unsupervised Skill Optimization From Natural Language Instructions]. \n Bo Ni, Li Li, Ryan A Rossi, Franck Dernoncourt, Tyler Derr. \n 
-. [https://arxiv.org/abs/2609.34381 Joint and Cross-Modal Video-Audio Generation and Editing: A Unified Formulation and Design Taxonomy]. \n Abhinav Sharma, Sai Karthik Navuluru, Wang Wei, Daksh Dangi, Xiangbo Gao, Li Li, Bo Ni, Vardhan Dongre, Junda Wu, Xiyang Hu, Jiuxiang Gu, Seunghyun Yoon, Tong Yu, Chien Van Nguyen, Mohamed Elmoghany, Nedim Lipka, Hoda Eldardiry, Hongjie Chen, Tyler Derr, Thien Huu Nguyen, Zhengzhong Tu, Nesreen K. Ahmed, Franck Dernoncourt, Ryan A. Rossi. \n 
+== Recent Preprints
+. [https://arxiv.org/abs/2611.34331 Puzzling-Bench: Evaluating Language Models on 23,777 Human-Written Puzzles with Community-Verified Answers]. \n Abhinav Sharma, Li Li, Chien Van Nguyen, Sai Karthik Navuluru, Bo Ni, Xiangbo Gao, Xiaolei Huang, Yue Zhao, Nesreen K. Ahmed, /Tyler Derr/, Yu Wang, Hongjie Chen, Zhengzhong Tu, Thien Huu Nguyen, Ryan A. Rossi, Franck Dernoncourt. \n
+. [https://arxiv.org/abs/2611.27211 Explicit Style Extraction for Personalized Long-Form Text Generation]. \n Jenitha Reddy Patel, Sameeksha Kini, Amulya Rayasam, Anisa Dye, Abhinav Sharma, Sai Karthik Navuluru, Bo Ni, Li Li, Junda Wu, Tong Yu, Nedim Lipka, Xiaolei Huang, /Tyler Derr/, Yue Zhao, Zhengzhong Tu, Yu Wang, Hongjie Chen, Thien Huu Nguyen, Nesreen K. Ahmed, Franck Dernoncourt, Ryan A. Rossi. \n
+. [https://arxiv.org/abs/2611.22495 Motion-Aware Reward Modeling for Instruction-Guided Video Editing]. \n Li Li, Xiangbo Gao, Bo Ni, Samyadeep Basu, Viet Dac Lai, Jing Shi, Seunghyun Yoon, Gang Wu, Yu Wang, Thien Huu Nguyen, /Tyler Derr/, Franck Dernoncourt, Zhengzhong Tu, Yue Zhao. \n
+. [https://arxiv.org/abs/2610.00737 Personalized Image Generation with Reasoning and Reflection]. \n Bo Ni, Ngoc N Tran, Qinwen Ge, Franck Dernoncourt, Seunghyun Yoon, Samyadeep Basu, Sungchul Kim, Puneet Mathur, Nedim Lipka, Tong Yu, Yu Wang, Ryan A Rossi, /Tyler Derr/. \n
+. [https://arxiv.org/abs/2609.38593 Prompt2Skill: Unsupervised Skill Optimization From Natural Language Instructions]. \n Bo Ni, Li Li, Ryan A Rossi, Franck Dernoncourt, Tyler /Derr/. \n 
+. [https://arxiv.org/abs/2609.34381 Joint and Cross-Modal Video-Audio Generation and Editing: A Unified Formulation and Design Taxonomy]. \n Abhinav Sharma, Sai Karthik Navuluru, Wang Wei, Daksh Dangi, Xiangbo Gao, Li Li, Bo Ni, Vardhan Dongre, Junda Wu, Xiyang Hu, Jiuxiang Gu, Seunghyun Yoon, Tong Yu, Chien Van Nguyen, Mohamed Elmoghany, Nedim Lipka, Hoda Eldardiry, Hongjie Chen, /Tyler Derr/, Thien Huu Nguyen, Zhengzhong Tu, Nesreen K. Ahmed, Franck Dernoncourt, Ryan A. Rossi. \n
+. [https://arxiv.org/abs/2609.06366 AutoKD: Autonomous Knowledge Discovery]. \n Qinwen Ge, Bo Ni, Haowei Fu, Ngoc N. Tran, Erik Blasch, /Tyler Derr/. \n
 . [https://arxiv.org/abs/2608.16097 Unifying Graph Neural Networks Through a Common Layer Equation]. \n Sai Karthik Navuluru, Siddhartha Shankar Das, Bo Ni, Hongjie Chen, Yu Wang, Baris Coskunuzer, Nesreen K. Ahmed, Franck Dernoncourt, Mahantesh Halappanavar, /Tyler Derr/, Ryan A. Rossi, Lakshman Tamil. \n 
-. [https://arxiv.org/abs/2606.20846 Adverse Online Social Interactions: A Multi-Level Evolutionary Analysis of Local Patterns, Diffusion, and Community Disruption]. \n Xueqi Cheng, Qinwen Ge, Hamid Karimi, Yushun Dong, Tyler Derr. \n 
 . [https://www.medrxiv.org/content/10.64898/2026.05.20.26353690v1 Evaluating Large Language Models for Translating Multimodal Phenotype Documentations into Executable EHR Phenotyping Algorithms]. \n Chao Yan, Yi Xin, Wu-Chen Su, Srushti Gangireddy, Shravani Durbhakula, Stephen P Bruehl, Alyson L Dickson, Lang Li, QiPing Feng, Bradley A Malin, /Tyler Derr/, Wei-Qi Wei. \n 
 . [https://arxiv.org/abs/2605.11290 ReAD: Reinforcement-Guided Capability Distillation for Large Language Models]. \n Xueqi Cheng, Xugui Zhou, \Tyler Derr\, Yushun Dong. \n
-. [https://arxiv.org/abs/2605.11317 SOMA: Efficient Multi-turn LLM Serving via Small Language Model]. \n Xueqi Cheng, Qiong Wu, Zhengyi Zhou, Xugui Zhou, \Tyler Derr\, Yushun Dong. \n
-. [https://arxiv.org/abs/2604.24996 Sparse Personalized Text Generation with Multi-Trajectory Reasoning] \n Bo Ni, Haowei Fu, Qinwen Ge, Franck Dernoncourt, Samyadeep Basu, Nedim Lipka, Seunghyun Yoon, Yu Wang, Nesreen K Ahmed, Subhojyoti Mukherjee, Puneet Mathur, Ryan A Rossi, /Tyler Derr/. \n
-. [https://arxiv.org/abs/2604.18955v1 Assessing Capabilities of Large Language Models in Social Media Analytics: A Multi-task Quest]. \n Ramtin Davoudi, Kartik Thakkar, Nazanin Donyapour, /Tyler Derr/, Hamid Karimi. \n 
-. [https://hal.science/hal-05555227v1/file/Figure_Captioning_and_Reasoning_Survey__ARR_Jan_6__without_SoC.pdf Figure Captioning with Large Generative Models: A Survey]. \n Chan-Wei Hu, Reuben Luera, Franck Dernoncourt, Huanjiang Liu, Seon Gyeom Kim, Ashish Singh, Puneet Mathur, Bo Ni, Samyadeep Basu, Hongjie Chen, Tak Yeon Lee, Edward Hsu, Seunghyun Yoon, Nesreen K. Ahmed, Li Li, Tong Yu, Sungchul Kim, Branislav Kveton, Subhojyoti Mukherjee, Jiuxiang Gu, Jihyung Kil, Zhehao Zhang, Junda Wu, Ashutosh Singh, Zichao Wang, Ruiyi Zhang, Yue Zhao, Nedim Lipka, Thien Huu Nguyen, /Tyler Derr/, Zhengzhong Tu, Yu Wang, Ting-Hao Kenneth Huang, Ryan A. Rossi. \n
-\[Code [https://github.com/GeQinwen/DataCentricBrainGraphs repo]\]
-. [https://arxiv.org/abs/2508.12466 Inverse-LLaVA: Eliminating Alignment Pre-training Through Text-to-Vision Mapping]. \n Xuhui Zhan, /Tyler Derr/. \n
-\[Code [https://github.com/xuhuizhan5/Inverse-LLaVA repo]\]
-. [https://arxiv.org/abs/2508.01128 Towards Bridging Review Sparsity in Recommendation with Textual Edge Graph Representation]. \n Leyao Wang\*, Xutao Mao\*, Xuhui Zhang, Yuying Zhao, Bo Ni, Ryan Rossi, Nesreen Ahmed, /Tyler Derr/. \n
-. [https://arxiv.org/abs/2505.01695 SimAug: Enhancing Recommendation with Pretrained Language Models for Dense and Balanced Data Augmentation]. \n Yuying Zhao, Xiaodong Yang, Huiyuan Chen, Xiran Fan, Yu Wang, Yiwei Cai, /Tyler Derr/. \n
-. [https://arxiv.org/abs/2505.01698 Amplifying Your Social Media Presence: Personalized Influential Content Generation with LLMs]. \n Yuying Zhao, Yu Wang, Xueqi Cheng, Anne Marie Tumlin, Yunchao Liu, Damin Xia, Meng Jiang, /Tyler Derr/. \n
-. [https://yuwvandy.github.io/paper/dpgnn.pdf Distance-wise Prototypical Graph Neural Network for Imbalanced Node Classification.] \n
-Yu Wang, Charu Aggarwal, and /Tyler Derr/. \n
-\[Code [https://github.com/YuWVandy/DPGNN repo]\]
-. [papers/self_supervised_learning_on_graphs.pdf Self-supervised Learning on Graphs: Deep Insights and New
-Directions.] \n
-Wei Jin, /Tyler Derr/, Haochen Liu, Yiqi Wang, Suhang Wang, Zitao Liu, and Jiliang Tang. \n
-. [https://arxiv.org/abs/2005.13170 Chat as Expected: Manipulating Black-box Neural Dialogue Models.] \n
-Haochen Liu, Zhiwei Wang, /Tyler Derr/, Zitao Liu, and Jiliang Tang. \n
-. [https://arxiv.org/abs/1909.06044 Say What I Want: Towards the Dark Side of Neural Dialogue Models.] \n
-Haochen Liu, /Tyler Derr/, Zitao Liu, and Jiliang Tang. \n
 
+== 2027
+. [https://arxiv.org/abs/2611.36820 Defending FCG-Based Malware Detectors Against Metamorphic Android Variants via LLM-Powered Code Refactoring]. \n Ngoc N. Tran, Noah Dahle, Bo Ni, Anwar Said, Waseem Abbas, Xenofon Koutsoukos, /Tyler Derr/,\n In Proceedings of the 20th Conference of the European Chapter of the Association for Computational Linguistics (*EACL*), Athens, Greece, March 9-14, 2027. \n
+. [https://arxiv.org/abs/2606.20846 Adverse Online Social Interactions: A Multi-Level Evolutionary Analysis of Local Patterns, Diffusion, and Community Disruption]. \n Xueqi Cheng, Qinwen Ge, Hamid Karimi, Yushun Dong, /Tyler Derr/. \n In Proceedings of the 20th ACM International Conference on Web Search and Data Mining (*WSDM*), Hong Kong, February 15-19, 2027. \n
+. [https://spie.org/medical-imaging/presentation/Multi-scale-feature-adaptation-between-a-frozen-SAM-3-encoder/14518-39 Multi-Scale Feature Adaptation Between a Frozen SAM 3 Encoder and a Convolutional Decoder in a U-Shaped Architecture for Medical Image Segmentation]. \n Ehsan Khodapanah Aghdam, Nick DiSanto, /Tyler Derr/, Jack H. Noble. \n In Proceedings of SPIE Medical Imaging (*SPIE-MI*), Vancouver, BC, Canada, February 14-18, 2027. \n
+. Generative Event Retiming: Context-Preserving Event-Time Control in Video. \n Xiangbo Gao, Li Li, Yidong Huang, Bo Ni, Samyadeep Basu, Seunghyun Yoon, /Tyler Derr/, Xiaolei Huang, Yu Wang, Thien Huu Nguyen, Yue Zhao, Zhengzhong Tu, Franck Dernoncourt. \n In Proceedings of the IEEE/CVF Winter Conference on Applications of Computer Vision (*WACV*), Lake Buena Vista, Florida, USA, January 4-8, 2027. \n
 
 == 2026
-. [https://www.sciencedirect.com/science/article/pii/S0925231226028687 Graph Unlearning: A Review]. \n Anwar Said, Ngoc N. Tran (co-first author), Yuying Zhao, /Tyler Derr/, Mudassir Shabbir, Waseem Abbas, Xenofon Koutsoukos. Neurocomputing, 2026.\n 
-. Generative Event Retiming: Context-Preserving Event-Time Control in Video. \n Xiangbo Gao, Li Li, Yidong Huang, Bo Ni, Samyadeep Basu, Seunghyun Yoon, /Tyler Derr/, Xiaolei Huang, Yu Wang, Thien Huu Nguyen, Yue Zhao, Zhengzhong Tu, Franck Dernoncourt. \n 
+. [https://www.sciencedirect.com/science/article/pii/S0925231226028687 A Survey of Graph Unlearning]. \n Anwar Said, Ngoc N. Tran (co-first author), Yuying Zhao, /Tyler Derr/, Mudassir Shabbir, Waseem Abbas, Xenofon Koutsoukos. Neurocomputing, 2026.\n
+. How Humans Search the Scientific Landscape: Exploration, Impact, and Lessons for Autonomous AI Scientists. \n Qinwen Ge, Tina Memarnishvili, /Tyler Derr/. \n In Proceedings of the 2026 IEEE International Conference on Big Data (*IEEE BigData*, AI4AutoSci Workshop), Phoenix, Arizona, USA, December 14-17, 2026. \n
 . [https://arxiv.org/abs/2508.12533 Defining and Benchmarking a Data-Centric Design Space for Brain Graph Construction]. \n Qinwen Ge, Roza G. Bayrak, Anwar Said, Catie Chang, Xenofon Koutsoukos, /Tyler Derr/. Journal of Data-centric Machine Learning Research (DMLR), 2026. \n
+\[Code [https://github.com/GeQinwen/DataCentricBrainGraphs repo]\]
 . [https://academic.oup.com/jamia/advance-article/doi/10.1093/jamia/ocag171/8858988 Guideline-Grounded Large Language Models for Extracting Genome-Informed Clinical Recommendations from Electronic Health Records]. Yi Xin,Kyle Davis, Wu-Chen Su, Chao Yan, /Tyler Derr/, Kavishwar B Wagholikar, Devi Priyanka Maripuri, Chunhua Weng, Casey Ta, Iftikhar J. Kullo, Krzysztof Kiryluk, Elisabeth A Rosenthal, James J. Cimino, Shawn Murphy, Wei-Qi Wei. Journal of the American Medical Informatics Association (JAMIA), 2026. \n 
-. [https://arxiv.org/abs/2602.21219 Reasoning-Based Personalized Generation for Users with Sparse Data]. \n Bo Ni, Branislav Kveton, Samyadeep Basu, Subhojyoti Mukherjee, Leyao Wang, Franck Dernoncourt, Sungchul Kim, Seunghyun Yoon, Zichao Wang, Ruiyi Zhang, Puneet Mathur, Jihyung Kil, Jiuxiang Gu, Nedim Lipka, Yu Wang, Ryan A. Rossi, /Tyler Derr/. Proceedings of the 5th Conference of the Asia-Pacific Chapter of the Association for Computational Linguistics and the 15th International Joint Conference on Natural Language Processing(*AACL-IJCNLP*), Hengqin, China, November 6-10, 2026. \n
+. [https://aclanthology.org/2026.aacl-long.219/ Reasoning-Based Personalized Generation for Sparse Users]. \n Bo Ni, Branislav Kveton, Samyadeep Basu, Subhojyoti Mukherjee, Leyao Wang, Franck Dernoncourt, Sungchul Kim, Seunghyun Yoon, Zichao Wang, Ruiyi Zhang, Puneet Mathur, Jihyung Kil, Jiuxiang Gu, Nedim Lipka, Yu Wang, Ryan A. Rossi, /Tyler Derr/. \n In Proceedings of the 15th International Joint Conference on Natural Language Processing and the 5th Conference of the Asia-Pacific Chapter of the Association for Computational Linguistics (*AACL-IJCNLP*), Hengqin, China, November 6-10, 2026. \n
 . [https://arxiv.org/abs/2508.06734 Quantifying the Generalization Gap: A New Benchmark for Out-of-Distribution Graph-Based Android Malware Classification]. \n Ngoc N. Tran, Anwar Said, Waseem Abbas, /Tyler Derr/, Xenofon Koutsoukos. \n In Proceedings of the 12th IEEE International Conference on Data Science and Advanced Analytics (*DSAA*), New Delhi, India, October 6-9, 2026. \n
 . [https://arxiv.org/abs/2608.23468 RAD: Rule-Augmented Relational Anomaly Detection]. \n Noah Dahle, Anne Tumlin, Ngoc Tran, Xenofon Koutsoukos, /Tyler Derr/. \n In Proceedings of the 35th ACM International Conference on Information and Knowledge Management (*CIKM*), Rome, Italy, November 7-11, 2026. \n 
-. [https://arxiv.org/pdf/2608.14881 Personalized Auto-Research: Towards a True AI Co-Scientist]. \n Bo Ni, Franck Derononcourt, Hongjie Chen, Yu Wang, Nesreen Ahmed, Zhengzhong Tu, /Tyler Derr/, Ryan Rossi. \n In Proceedings of the 1st ACM AI Leadership Summit, Atlanta, USA, August 30 - September 2, 2026. \n 
+. [https://arxiv.org/pdf/2608.14881 Personalized Auto-Research: Towards a True AI Co-Scientist]. \n Bo Ni, Franck Dernoncourt, Hongjie Chen, Yu Wang, Nesreen Ahmed, Zhengzhong Tu, /Tyler Derr/, Ryan Rossi. \n In Proceedings of the 1st ACM AI Leadership Summit, Atlanta, USA, August 30 - September 2, 2026. \n 
 . [https://arxiv.org/abs/2502.06872 Towards Trustworthy Retrieval Augmented Generation for Large Language Models: A Survey]. \n Bo Ni, Zheyuan Liu, Leyao Wang, Yongjia Lei, Yuying Zhao, Xueqi Cheng, Qingkai Zeng, Luna Dong, Yinglong Xia, Krishnaram Kenthapadi, \n Ryan Rossi, Franck Dernoncourt, Md Mehrab Tanjim, Nesreen Ahmed, Xiaorui Liu, Wenqi Fan, Erik Blasch, Yu Wang, Meng Jiang, /Tyler Derr/. \n ACM Computing Surveys (*CSUR*), 2026. \n
 . [https://arxiv.org/abs/2510.16306 Scaffold-Aware Generative Augmentation and Reranking for Enhanced Virtual Screening]. \n Xin Wang, Yu Wang, Yunchao Liu, Jens Meiler, /Tyler Derr/. \n Proceedings of the 2026 SIAM International Conference on Data Mining (*SDM*), Salt Lake City, Utah, USA, November 19-20, 2026. \n 
 . [https://link.springer.com/chapter/10.1007/978-3-032-32357-6_13 Reachability-Based Formal Verification of Graph Neural Networks with Node and Edge Features]. \n Anne M. Tumlin, Ben Wooding, Zhenxuan Shao, Diego Manzanas Lopez, /Tyler Derr/,  Taylor T. Johnson. In International Symposium on AI Verification (*SAIV*), Lisbon, Portugal, July 24-25, 2026. \n
@@ -47,7 +36,7 @@ Haochen Liu, /Tyler Derr/, Zitao Liu, and Jiliang Tang. \n
 . [https://aclanthology.org/2026.findings-acl.2111/ Risk-Controlled Event-Driven Cascading Updates for Knowledge Graph Consistency Restoration]. \n Bo Ni, Qinwen Ge, Haowei Fu, Ryan A. Rossi, Xiaorui Liu, Jiejun Xu, /Tyler Derr/. \n In Findings of the Association for Computational Linguistics: *ACL*, San Diego, CA, USA, July 2-7, 2026. \n 
 . [https://dl.acm.org/doi/abs/10.1145/3803550 A Survey on Signed Network Reconstruction Modeling and its Applications]. \n Aikta Arya, Pradumn Kumar Pandey, Niloy Ganguly, /Tyler Derr/. \n ACM Transactions on Knowledge Discovery from Data (*TKDD*), 2026. \n 
 . [https://arxiv.org/pdf/2408.01129 A Survey of Mamba]. \n Haohao Qu, Liangbo Ning, Rui An, Wenqi Fan, /Tyler Derr/, Hui Liu, Xin Xu, Qing Li. \n ACM Transactions on Intelligent Systems and Technology (*TIST*), 2026. \n
-. [https://dl.acm.org/doi/10.1145/3816701 Referral Required: When AI Blocks Access to Human Doctors]. \n /Tyler Derr./ ACM AI Letters (*AILET*), 2026. \n
+. [https://dl.acm.org/doi/10.1145/3816701 Referral Required: When AI Blocks Access to Human Doctors]. \n /Tyler Derr/. ACM AI Letters (*AILET*), 2026. \n
 . [papers/LLM-based_User_Simulated_Data_Generation_Survey.pdf Large Language Models for Conversational User Simulation: A Comprehensive Survey] \n Bo Ni, Leyao Wang, Yu Wang, Branislav Kveton, Franck Dernoncourt, Yu Xia, Hongjie Chen, Reuben Leura, Samyadeep Basu, Subhojyoti Mukherjee, \n Puneet Mathur, Nesreen Ahmed, Junda Wu, Li Li, Huixin Zhang, Ruiyi Zhang, Tong Yu, Sungchul Kim, Jiuxiang Gu, Zhengzhong Tu, Alexa Siu, \n Zichao Wang, David Seunghyun Yoon, Nedim Lipka, Namyong Park, Zihao Lin, Trung Bui, Yue Zhao, /Tyler Derr/, Ryan A. Rossi. \n In Proceedings of the 19th Conference of the European Chapter of the Association for Computational Linguistics (*EACL*), Rabat, Morocco, March 24-29, 2026. \n
 \[Survey [https://github.com/Arstanley/Awesome-LLM-Conversation-Simulation repo]\]
 . [https://arxiv.org/abs/2512.03100 Ensemble Privacy Defense for Knowledge-Intensive LLMs against Membership Inference Attacks] \n Haowei Fu, Bo Ni (co-first author), Han Xu, Kunpeng Liu, Dan Lin, /Tyler Derr/. \n In Findings of the Association for Computational Linguistics: *EACL*, Rabat, Morocco, March 24-29, 2026. \n
@@ -343,41 +332,6 @@ Information and Knowledge Management (*CIKM*)/,
 
 
 
-
-#= Preprints
-
-#- [[papers/self_supervised_learning_on_graphs.pdf Self-supervised Learning on Graphs: Deep Insights and New Directions.] \n
-#Wei Jin, /Tyler Derr/, Haochen Liu, Yiqi Wang, Suhang Wang, Zitao Liu, and Jiliang Tang. \n
-
-#- Deep Centrality Measurement for Signed Networks. \n
-#/Tyler Derr/, Yi Chang, Charu Aggarwal, and Jiliang Tang. \n
-
-#- Explaining the Behavior of Deep Neural Networks Through the Lens of
-#Decision Boundary. \n
-#Hamid Karimi, /Tyler Derr/, Jiliang Tang. \n
-
-#- [papers/manipulating_dialogue_models.pdf Chat as Expected: Manipulating Black-box Neural Dialogue Models.] \n
-#Haochen Liu, Zhiwei Wang, /Tyler Derr/, Zitao Liu, and Jiliang Tang. \n
-
-#- A Survey of Computational Methods in Massive Open Online Courses. \n
-#Jiangtao Huang, /Tyler Derr/, Hamid Karimi, and Jiliang Tang. \n
-
-#Wenqi Fan, Yao Ma, /Tyler Derr/, Jianping Wang, Yulong Gu, Shuaiqiang
-#Wang, Dawei Yin, Jiliang Tang, and Qing Li. \n
-#Zero-shot Recommendations with Knowledge Graph.
-
-#- [papers/dialogue_model_dark_side.pdf Say What I Want: Towards the Dark Side of Neural Dialogue Models.] \n
-#Haochen Liu, /Tyler Derr/, Zitao Liu, and Jiliang Tang. \n
-
-#- [papers/decision_boundary_dnn.pdf Characterizing the Decision Boundary of Deep Neural Networks.] \n
-#Hamid Karimi, /Tyler Derr/, and Jiliang Tang. \n
-
-#Wenqi Fan, /Tyler Derr/, Yao Ma, Jianping Wang, Jiliang Tang, and Qing
-#Li. \n
-#Deep Customer-to-Customer Recommendations. \n
-
-
-
 = Symposiums / Workshops (Non-archival)
 
 . Knowledge Graph Prompting for Multi-Document Question Answering. \n
@@ -396,7 +350,7 @@ Catherine Yang, Yuying Zhao, and /Tyler Derr/. \n
 Yuying Zhao (co-first author), Yunfei Hu (co-first author), Curtis T. Schunk, Yingxiang Ma, /Tyler Derr/, and Xin Maizie Zhou. \n
 RECOMB-Seq Conference, Presentation and poster, 2023. 
 . [https://arxiv.org/pdf/2112.00238.pdf Imbalanced Graph Classification via Graph-of-Graph Neural Network]. \n
-Yu Wang, Yuying Zhao, Neil Shah, /Tyler Derr./ \n
+Yu Wang, Yuying Zhao, Neil Shah, /Tyler Derr/. \n
 The 1st International Workshop on Machine Learning on Graphs (MLoG) @ WSDM, Poster, 2022. 
 . [https://yuwvandy.github.io/paper/dpgnn.pdf Distance-wise Prototypical Graph Neural Network for Imbalanced Node Classification.] \n
 Yu Wang, Charu Aggarwal, and /Tyler Derr/. \n
@@ -457,3 +411,71 @@ ENCODE 2015: Research Applications and Users Meeting, Poster, 2015.
 . Archimedes and His Approximation of sqrt(3). \n
 /Tyler Derr/. \n
 MAA-EPaDel Regional Spring Conference, Student Paper Session Talk, 2013.
+
+
+== Older Preprints
+. [https://arxiv.org/abs/2605.11317 SOMA: Efficient Multi-turn LLM Serving via Small Language Model]. \n Xueqi Cheng, Qiong Wu, Zhengyi Zhou, Xugui Zhou, \Tyler Derr\, Yushun Dong. \n
+. [https://arxiv.org/abs/2604.24996 Sparse Personalized Text Generation with Multi-Trajectory Reasoning] \n Bo Ni, Haowei Fu, Qinwen Ge, Franck Dernoncourt, Samyadeep Basu, Nedim Lipka, Seunghyun Yoon, Yu Wang, Nesreen K Ahmed, Subhojyoti Mukherjee, Puneet Mathur, Ryan A Rossi, /Tyler Derr/. \n
+. [https://arxiv.org/abs/2604.18955v1 Assessing Capabilities of Large Language Models in Social Media Analytics: A Multi-task Quest]. \n Ramtin Davoudi, Kartik Thakkar, Nazanin Donyapour, /Tyler Derr/, Hamid Karimi. \n 
+. [https://hal.science/hal-05555227v1/file/Figure_Captioning_and_Reasoning_Survey__ARR_Jan_6__without_SoC.pdf Figure Captioning with Large Generative Models: A Survey]. \n Chan-Wei Hu, Reuben Luera, Franck Dernoncourt, Huanjiang Liu, Seon Gyeom Kim, Ashish Singh, Puneet Mathur, Bo Ni, Samyadeep Basu, Hongjie Chen, Tak Yeon Lee, Edward Hsu, Seunghyun Yoon, Nesreen K. Ahmed, Li Li, Tong Yu, Sungchul Kim, Branislav Kveton, Subhojyoti Mukherjee, Jiuxiang Gu, Jihyung Kil, Zhehao Zhang, Junda Wu, Ashutosh Singh, Zichao Wang, Ruiyi Zhang, Yue Zhao, Nedim Lipka, Thien Huu Nguyen, /Tyler Derr/, Zhengzhong Tu, Yu Wang, Ting-Hao Kenneth Huang, Ryan A. Rossi. \n
+. [https://arxiv.org/abs/2508.12466 Inverse-LLaVA: Eliminating Alignment Pre-training Through Text-to-Vision Mapping]. \n Xuhui Zhan, /Tyler Derr/. \n
+\[Code [https://github.com/xuhuizhan5/Inverse-LLaVA repo]\]
+. [https://arxiv.org/abs/2508.01128 Towards Bridging Review Sparsity in Recommendation with Textual Edge Graph Representation]. \n Leyao Wang\*, Xutao Mao\*, Xuhui Zhang, Yuying Zhao, Bo Ni, Ryan Rossi, Nesreen Ahmed, /Tyler Derr/. \n
+. [https://arxiv.org/abs/2505.01695 SimAug: Enhancing Recommendation with Pretrained Language Models for Dense and Balanced Data Augmentation]. \n Yuying Zhao, Xiaodong Yang, Huiyuan Chen, Xiran Fan, Yu Wang, Yiwei Cai, /Tyler Derr/. \n
+. [https://arxiv.org/abs/2505.01698 Amplifying Your Social Media Presence: Personalized Influential Content Generation with LLMs]. \n Yuying Zhao, Yu Wang, Xueqi Cheng, Anne Marie Tumlin, Yunchao Liu, Damin Xia, Meng Jiang, /Tyler Derr/. \n
+. [https://yuwvandy.github.io/paper/dpgnn.pdf Distance-wise Prototypical Graph Neural Network for Imbalanced Node Classification.] \n
+Yu Wang, Charu Aggarwal, and /Tyler Derr/. \n
+\[Code [https://github.com/YuWVandy/DPGNN repo]\]
+. [papers/self_supervised_learning_on_graphs.pdf Self-supervised Learning on Graphs: Deep Insights and New
+Directions.] \n
+Wei Jin, /Tyler Derr/, Haochen Liu, Yiqi Wang, Suhang Wang, Zitao Liu, and Jiliang Tang. \n
+. [https://arxiv.org/abs/2005.13170 Chat as Expected: Manipulating Black-box Neural Dialogue Models.] \n
+Haochen Liu, Zhiwei Wang, /Tyler Derr/, Zitao Liu, and Jiliang Tang. \n
+. [https://arxiv.org/abs/1909.06044 Say What I Want: Towards the Dark Side of Neural Dialogue Models.] \n
+Haochen Liu, /Tyler Derr/, Zitao Liu, and Jiliang Tang. \n
+
+
+
+~~~
+{}{raw}
+<script>
+(function () {
+    const elements = document.querySelectorAll(
+        '#layout-content h1, #layout-content h2, #layout-content ol'
+    );
+
+    const publicationLists = [];
+    let inYearSection = false;
+
+    elements.forEach(el => {
+        if (el.matches('h1, h2')) {
+	    inYearSection = /^\d{4}( and before)?$/i.test(el.textContent.trim());
+        } else if (inYearSection) {
+            publicationLists.push(el);
+        }
+    });
+
+    let total = publicationLists.reduce(
+        (sum, list) => sum + list.children.length, 0
+    );
+
+    publicationLists.forEach(list => {
+        list.reversed = true;
+        list.start = total;
+        list.classList.add('publication-list');
+        total -= list.children.length;
+    });
+})();
+</script>
+
+<style>
+ol.publication-list > li::marker {
+    content: "[" counter(list-item) "] ";
+}
+
+#layout-content ol:not(.publication-list) {
+    list-style-type: disc;
+}
+</style>
+
+~~~
